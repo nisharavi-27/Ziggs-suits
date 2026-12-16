@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZIGGS | Book an Appointment</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+  <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/ziggs-logo.webp - Copy.png" alt="ZIGGS Bespoke Tailoring">
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link ">Home</a>
+
+            <div class="nav-dropdown">
+                <button class="dropdown-toggle" aria-expanded="false">
+                    Discover <span>⌄</span>
+                </button>
+
+                <div class="dropdown-menu">
+                    <a href="discover.html#men">
+                        <span>01</span>
+                        <div>
+                            <strong>Men</strong>
+                            <small>Made-to-measure tailoring</small>
+                        </div>
+                    </a>
+
+                    <a href="discover.html#women">
+                        <span>02</span>
+                        <div>
+                            <strong>Women</strong>
+                            <small>Modern tailored elegance</small>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <a href="collections.html" class="nav-link">Collections</a>
+            <a href="about.html" class="nav-link">Our Story</a>
+            <a href="journal.html" class="nav-link">Journal</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+
+            <a href="appointment.html" class="nav-appointment">
+                Book an Appointment
+            </a>
+        </nav>
+    </header>
+
+
+    <!-- APPOINTMENT HERO -->
+    <section class="appointment-hero">
+
+        <div class="appointment-hero-content">
+            <p>THE ZIGGS EXPERIENCE</p>
+
+            <h1>Let's Create<br>Something <span>Exceptional.</span></h1>
+
+            <p>
+                Every great suit begins with a conversation.
+                Schedule your personal consultation with ZIGGS.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- APPOINTMENT FORM -->
+    <section class="appointment-section">
+
+        <div class="appointment-heading">
+            <p>PERSONAL CONSULTATION</p>
+            <h2>Book Your Appointment</h2>
+            <span>
+                Share a few details with us. Our team will get in touch
+                to discuss your requirements.
+            </span>
+        </div>
+
+        <form class="appointment-form" id="appointmentForm">
+
+            <div class="appointment-field">
+                <label for="appointmentName">Full Name</label>
+                <input type="text" id="appointmentName"
+                    placeholder="Enter your full name" required>
+            </div>
+
+            <div class="appointment-field">
+                <label for="appointmentAge">Age</label>
+                <input type="number" id="appointmentAge"
+                    placeholder="Enter your age" min="1" max="120" required>
+            </div>
+
+            <div class="appointment-field">
+                <label for="appointmentEmail">Email Address</label>
+                <input type="email" id="appointmentEmail"
+                    placeholder="Enter your email" required>
+            </div>
+
+            <div class="appointment-field">
+                <label for="appointmentPhone">Phone Number</label>
+                <input type="tel" id="appointmentPhone"
+                    placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="appointment-field">
+                <label for="appointmentCollection">Select Collection</label>
+                <select id="appointmentCollection" required>
+                    <option value="">Choose your collection</option>
+                    <option value="Men's Suits">Men's Suits</option>
+                    <option value="Women's Suits">Women's Suits</option>
+                    <option value="Customized Suits">Customized Suits</option>
+                </select>
+            </div>
+
+            <div class="appointment-field">
+                <label for="appointmentDate">Preferred Date</label>
+                <input type="date" id="appointmentDate" required>
+            </div>
+
+            <div class="appointment-field">
+                <label for="appointmentTime">Preferred Time</label>
+                <select id="appointmentTime" required>
+                    <option value="">Choose a time</option>
+                    <option value="10 AM - 12 PM">10 AM - 12 PM</option>
+                    <option value="12 PM - 2 PM">12 PM - 2 PM</option>
+                    <option value="2 PM - 4 PM">2 PM - 4 PM</option>
+                    <option value="4 PM - 6 PM">4 PM - 6 PM</option>
+                </select>
+            </div>
+
+            <div class="appointment-field appointment-full">
+                <label for="appointmentMessage">Tell Us About Your Requirements</label>
+                <textarea id="appointmentMessage"
+                    placeholder="Describe your suit preferences..."
+                    rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="appointment-submit">
+                REQUEST APPOINTMENT
+            </button>
+
+            <p id="appointmentStatus" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+
+<footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <img src="images/Ziggs Logo - white logo.png" alt="ZIGGS logo">
+
+                <p>
+                    Customized suits for men and women.
+                    Crafted with individuality.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="discover.html">Discover</a>
+                <a href="collections.html">Collections</a>
+                <a href="about.html">Our Story</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>INFORMATION</h4>
+                <a href="journal.html">Journal</a>
+                <a href="contact.html">Contact</a>
+                <a href="appointment.html">Appointments</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>CONNECT</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Facebook</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 ZIGGS. All Rights Reserved.</p>
+            <p>THE ART OF BESPOKE TAILORING.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

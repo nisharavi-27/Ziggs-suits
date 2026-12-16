@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Collections | ZIGGS</title>
+    <meta name="description" content="Explore the ZIGGS bespoke suit collections for men and women.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/ziggs-logo.webp - Copy.png" alt="ZIGGS Bespoke Tailoring">
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link ">Home</a>
+
+            <div class="nav-dropdown">
+                <button class="dropdown-toggle" aria-expanded="false">
+                    Discover <span>⌄</span>
+                </button>
+
+                <div class="dropdown-menu">
+                    <a href="discover.html#men">
+                        <span>01</span>
+                        <div>
+                            <strong>Men</strong>
+                            <small>Made-to-measure tailoring</small>
+                        </div>
+                    </a>
+
+                    <a href="discover.html#women">
+                        <span>02</span>
+                        <div>
+                            <strong>Women</strong>
+                            <small>Modern tailored elegance</small>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <a href="collections.html" class="nav-link active">Collections</a>
+            <a href="about.html" class="nav-link">Our Story</a>
+            <a href="journal.html" class="nav-link">Journal</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+
+            <a href="appointment.html" class="nav-appointment">
+                Book an Appointment
+            </a>
+        </nav>
+    </header>
+
+
+<main>
+
+    <!-- COLLECTION HERO -->
+
+    <section class="collection-hero">
+
+        <div class="collection-hero-overlay"></div>
+
+        <div class="collection-hero-content">
+
+            <p>THE ZIGGS EDIT</p>
+
+            <h1>
+                Designed to Inspire.<br>
+                <span>Tailored to Belong.</span>
+            </h1>
+
+            <p>
+                Discover thoughtfully curated tailoring,
+                where timeless elegance meets contemporary design.
+            </p>
+
+            <a href="#signature" class="btn btn-gold">
+                Explore Collections
+            </a>
+
+        </div>
+
+        <div class="collection-hero-number">
+            COLLECTIONS — 2026
+        </div>
+
+    </section>
+
+
+    <!-- COLLECTION INTRODUCTION -->
+
+    <section class="collection-intro">
+
+        <p class="section-label">A WORLD OF PERSONAL STYLE</p>
+
+        <h2>
+            Every occasion deserves<br>
+            <span>something exceptional.</span>
+        </h2>
+
+        <p>
+            From timeless signature pieces to memorable occasion wear,
+            explore collections created to reflect your personality.
+        </p>
+
+    </section>
+
+
+    <!-- SIGNATURE COLLECTION -->
+
+    <section class="product-collection" id="signature">
+
+        <div class="product-heading">
+
+            <div>
+                <p class="section-label">01 — THE ESSENTIAL EDIT</p>
+                <h2>Signature Collection</h2>
+                <p>
+                    Refined silhouettes. Timeless sophistication.
+                </p>
+            </div>
+
+            <span class="collection-count">01 / 04</span>
+
+        </div>
+
+        <div class="product-grid">
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="images/men_suit-3.jpeg"
+                        alt="Classic tailored suit"
+                        loading="lazy">
+
+                    <span class="product-tag">SIGNATURE</span>
+
+                    <a href="appointment.html" class="product-action">
+                        Enquire Now ↗
+                    </a>
+                </div>
+
+                <div class="product-details">
+                    <span>01 / MEN</span>
+                    <h3>The Classic Silhouette</h3>
+                    <p>Elegance in every detail.</p>
+                </div>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="images/men_suit-2.jpeg"
+                        alt="Luxury formal menswear"
+                        loading="lazy">
+
+                    <span class="product-tag">SIGNATURE</span>
+
+                    <a href="appointment.html" class="product-action">
+                        Enquire Now ↗
+                    </a>
+                </div>
+
+                <div class="product-details">
+                    <span>02 / MEN</span>
+                    <h3>The Modern Gentleman</h3>
+                    <p>Contemporary refinement.</p>
+                </div>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="images/women_suit-3.jpeg"
+                        alt="Women's elegant tailored outfit"
+                        loading="lazy">
+
+                    <span class="product-tag">SIGNATURE</span>
+
+                    <a href="appointment.html" class="product-action">
+                        Enquire Now ↗
+                    </a>
+                </div>
+
+                <div class="product-details">
+                    <span>03 / WOMEN</span>
+                    <h3>The Refined Form</h3>
+                    <p>Modern elegance redefined.</p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- WEDDING COLLECTION -->
+
+    <section class="product-collection wedding-collection">
+
+        <div class="product-heading">
+
+            <div>
+                <p class="section-label">02 — MADE FOR MOMENTS</p>
+                <h2>Wedding Collection</h2>
+                <p>
+                    Celebrate life's most memorable occasions in style.
+                </p>
+            </div>
+
+            <span class="collection-count">02 / 04</span>
+
+        </div>
+
+        <div class="wedding-feature">
+
+            <div class="wedding-image"></div>
+
+            <div class="wedding-content">
+
+                <p class="section-label">THE CELEBRATION EDIT</p>
+
+                <h3>
+                    A Moment to Remember.<br>
+                    A Suit to Cherish.
+                </h3>
+
+                <p>
+                    Thoughtfully tailored formalwear for weddings,
+                    celebrations and unforgettable occasions.
+                </p>
+
+                <a href="appointment.html" class="text-link">
+                    Create Your Wedding Look ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BUSINESS COLLECTION -->
+
+    <section class="product-collection business-collection">
+
+        <div class="product-heading">
+
+            <div>
+                <p class="section-label">03 — THE PROFESSIONAL EDIT</p>
+                <h2>Business Collection</h2>
+                <p>
+                    A refined expression of confidence and individuality.
+                </p>
+            </div>
+
+            <span class="collection-count">03 / 04</span>
+
+        </div>
+
+        <div class="business-feature">
+
+            <div class="business-content">
+
+                <p class="section-label">BEYOND THE ORDINARY</p>
+
+                <h3>
+                    Make Every<br>
+                    Impression Count.
+                </h3>
+
+                <p>
+                    Discover sophisticated formalwear designed
+                    for professional occasions, meetings
+                    and everyday confidence.
+                </p>
+
+                <a href="appointment.html" class="text-link">
+                    Explore Business Tailoring ↗
+                </a>
+
+            </div>
+
+            <div class="business-image"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EVENING COLLECTION -->
+
+    <section class="evening-collection">
+
+        <div class="evening-overlay"></div>
+
+        <div class="evening-content">
+
+            <p class="section-label">04 — THE EVENING EDIT</p>
+
+            <h2>
+                Elegance After<br>
+                <span>Hours.</span>
+            </h2>
+
+            <p>
+                Sophisticated eveningwear for occasions
+                that deserve something extraordinary.
+            </p>
+
+            <a href="appointment.html" class="btn btn-gold">
+                Enquire About Custom Tailoring
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOM TAILORING -->
+
+    <section class="custom-collection">
+
+        <p class="section-label">NOTHING OFF THE RACK</p>
+
+        <h2>
+            Your Vision.<br>
+            <span>Our Craftsmanship.</span>
+        </h2>
+
+        <p>
+            Have a design in mind? Let us create a personalized
+            suit that reflects your style, measurements and preferences.
+        </p>
+
+        <a href="appointment.html" class="btn btn-dark">
+            Begin Your Bespoke Journey ↗
+        </a>
+
+    </section>
+
+
+    <!-- APPOINTMENT -->
+
+    <section class="collection-appointment">
+
+        <p class="section-label">THE PERFECT FIT STARTS HERE</p>
+
+        <h2>
+            Your Next Favourite<br>
+            <span>Suit Awaits.</span>
+        </h2>
+
+        <a href="appointment.html" class="btn btn-gold">
+            Book an Appointment ↗
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <img src="images/Ziggs Logo - white logo.png" alt="ZIGGS logo">
+
+                <p>
+                    Customized suits for men and women.
+                    Crafted with individuality.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="discover.html">Discover</a>
+                <a href="collections.html">Collections</a>
+                <a href="about.html">Our Story</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>INFORMATION</h4>
+                <a href="journal.html">Journal</a>
+                <a href="contact.html">Contact</a>
+                <a href="appointment.html">Appointments</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>CONNECT</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Facebook</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 ZIGGS. All Rights Reserved.</p>
+            <p>THE ART OF BESPOKE TAILORING.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

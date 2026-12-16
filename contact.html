@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | ZIGGS</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+   <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/ziggs-logo.webp - Copy.png" alt="ZIGGS Bespoke Tailoring">
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+
+            <div class="nav-dropdown">
+                <button class="dropdown-toggle" aria-expanded="false">
+                    Discover <span>⌄</span>
+                </button>
+
+                <div class="dropdown-menu">
+                    <a href="discover.html#men">
+                        <span>01</span>
+                        <div>
+                            <strong>Men</strong>
+                            <small>Made-to-measure tailoring</small>
+                        </div>
+                    </a>
+
+                    <a href="discover.html#women">
+                        <span>02</span>
+                        <div>
+                            <strong>Women</strong>
+                            <small>Modern tailored elegance</small>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <a href="collections.html" class="nav-link">Collections</a>
+            <a href="about.html" class="nav-link">Our Story</a>
+            <a href="journal.html" class="nav-link">Journal</a>
+            <a href="contact.html" class="nav-link active">Contact</a>
+
+            <a href="appointment.html" class="nav-appointment">
+                Book an Appointment
+            </a>
+        </nav>
+    </header>
+
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+
+        <div class="contact-hero-content">
+
+            <p class="contact-eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+            <h1>
+                Let's Start a<br>
+                <span>Conversation.</span>
+            </h1>
+
+            <p>
+                Whether you have a question about our collections
+                or wish to begin your bespoke journey,
+                we're here to help.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT INTRO -->
+    <section class="contact-intro">
+
+        <p class="contact-eyebrow">GET IN TOUCH</p>
+
+        <h2>
+            Every Great Suit<br>
+            <span>Begins with a Conversation.</span>
+        </h2>
+
+        <p>
+            Connect with ZIGGS for personalized assistance,
+            styling enquiries and bespoke tailoring consultations.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION AND FORM -->
+    <section class="contact-main">
+
+        <div class="contact-details">
+
+            <p class="contact-eyebrow">CONTACT INFORMATION</p>
+
+            <h2>We Are Here<br>For You.</h2>
+
+            <div class="contact-detail-item">
+                <span>VISIT US</span>
+                <h3>Our Studio</h3>
+                <p>Our studio address will be updated soon.</p>
+            </div>
+
+            <div class="contact-detail-item">
+                <span>EMAIL US</span>
+                <h3>Email</h3>
+                <p>hello@ziggs.com</p>
+            </div>
+
+            <div class="contact-detail-item">
+                <span>CALL US</span>
+                <h3>Phone</h3>
+                <p>Contact number will be updated soon.</p>
+            </div>
+
+        </div>
+
+
+        <!-- ENQUIRY FORM -->
+        <div class="contact-form-container">
+
+            <p class="contact-eyebrow">SEND AN ENQUIRY</p>
+
+            <h2>How Can We Help?</h2>
+
+            <form class="contact-form" id="contactForm">
+
+                <div class="contact-input-group">
+
+                    <label for="contactName">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="contact-input-group">
+
+                    <label for="contactEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="contact-input-group">
+
+                    <label for="contactPhone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="contactPhone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="contact-input-group">
+
+                    <label for="contactSubject">Subject</label>
+
+                    <select id="contactSubject" name="subject" required>
+
+                        <option value="">Select an enquiry type</option>
+                        <option value="Mens Collection">Men's Collection</option>
+                        <option value="Womens Collection">Women's Collection</option>
+                        <option value="Custom Tailoring">Custom Tailoring</option>
+                        <option value="General Enquiry">General Enquiry</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="contact-input-group">
+
+                    <label for="contactMessage">Your Message</label>
+
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="contact-submit">
+                    SEND MESSAGE
+                </button>
+
+                <p class="contact-form-note" id="contactStatus" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAP SECTION -->
+    <section class="contact-map-section">
+
+        <div class="contact-map-heading">
+
+            <p class="contact-eyebrow">FIND OUR STUDIO</p>
+
+            <h2>
+                Visit <span>ZIGGS.</span>
+            </h2>
+
+            <p>
+                We'd be delighted to welcome you.
+                Our studio location will appear here.
+            </p>
+
+        </div>
+
+        <div class="contact-map-placeholder">
+
+            <div class="map-placeholder-content">
+
+                <span>LOCATION</span>
+
+                <h3>ZIGGS Studio</h3>
+
+                <p>Our Google Map location will be added here.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- APPOINTMENT SECTION -->
+    <section class="contact-appointment">
+
+        <p class="contact-eyebrow">EXPERIENCE BESPOKE TAILORING</p>
+
+        <h2>
+            Ready to Create<br>
+            <span>Your Perfect Suit?</span>
+        </h2>
+
+        <p>
+            Let's make your next suit a reflection of your individuality.
+        </p>
+
+        <a href="appointment.html">BOOK AN APPOINTMENT</a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+<footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <img src="images/Ziggs Logo - white logo.png" alt="ZIGGS logo">
+
+                <p>
+                    Customized suits for men and women.
+                    Crafted with individuality.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="discover.html">Discover</a>
+                <a href="collections.html">Collections</a>
+                <a href="about.html">Our Story</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>INFORMATION</h4>
+                <a href="journal.html">Journal</a>
+                <a href="contact.html">Contact</a>
+                <a href="appointment.html">Appointments</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>CONNECT</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Facebook</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 ZIGGS. All Rights Reserved.</p>
+            <p>THE ART OF BESPOKE TAILORING.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
